@@ -13,9 +13,9 @@ import {
   Fingerprint,
   Check,
   Wand2,
-  Github,
   Heart
 } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 import { MetaPromptState, GenerationStatus, Language } from './types';
 import { DEFAULT_FORM_STATE, PROTOCOLS, UI_TEXT } from './constants';
 import { generateMetaPrompt } from './services/promptService';
@@ -53,7 +53,7 @@ export default function App() {
     return t.steps[id as keyof typeof t.steps] || id;
   };
 
-  const updateState = (section: keyof MetaPromptState, key: string, value: any) => {
+  const updateState = (section: Exclude<keyof MetaPromptState, 'language'>, key: string, value: any) => {
     setState(prev => ({
       ...prev,
       [section]: {
