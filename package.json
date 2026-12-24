@@ -8,7 +8,7 @@
     "url": "https://github.com/voku/BlindSpotMetaPromptApp"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": "^20.19.0 || >=22.12.0"
   },
   "scripts": {
     "dev": "vite",
@@ -22,8 +22,8 @@
   },
   "devDependencies": {
     "@types/node": "^26.0.0",
-    "@vitejs/plugin-react": "^5.0.0",
+    "@vitejs/plugin-react": "^6.0.0",
     "typescript": "~5.9.0",
-    "vite": "^6.2.0"
+    "vite": "^8.0.0"
   }
 }
